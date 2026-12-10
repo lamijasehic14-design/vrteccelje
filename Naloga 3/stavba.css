@@ -1,0 +1,78 @@
+
+
+/* Osnovni izgled spletne strani */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFFFFF;
+    margin: 20px auto;
+    max-width: 900px;
+    padding: 0 15px;
+    text-align: center;
+    color: #000000;
+}
+
+/* Glavni naslov */
+h1 {
+    color: #5c4617;
+    border-bottom: 3px solid #D9A441;
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+/* Kartica s podatki o stavbi */
+.stavba {
+    background-color: #F7EBD8;
+    border: 1px solid #D9A441;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Naslov stavbe */
+.stavba h2 {
+    color: #5c4617;
+    margin-top: 0;
+    text-align: center;
+}
+
+/* Podatki o lokaciji */
+.lokacija {
+    background-color: #EEDFC9;
+    padding: 10px;
+    border-left: 4px solid #D9A441;
+    margin: 10px 0;
+    text-align: center;
+}
+
+/* Poudarjeno besedilo */
+strong {
+    color: #5c4617;
+}
+
+/* Fotografija stavbe */
+img {
+    display: block;
+    max-width: 100%;
+    width: 500px;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 6px;
+}
+
+/* Navigacija */
+nav {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+nav a {
+    color: #000000;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #D9A441;
+}
